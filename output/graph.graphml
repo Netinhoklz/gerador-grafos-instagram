@@ -1,0 +1,6409 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="relationship" attr.type="string"/>
+<key id="d2" for="node" attr.name="is_verified" attr.type="boolean"/>
+<key id="d1" for="node" attr.name="collected" attr.type="boolean"/>
+<key id="d0" for="node" attr.name="depth" attr.type="long"/>
+<graph edgedefault="directed"><node id="pedroemrx_">
+  <data key="d0">0</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="_gnclvs000">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="m.allenkar">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="santx_adrian021">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="erickzin_xp_77">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="santtos_ofc19">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="dennis_sqr">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="adyla_mariaa">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="l1viane__">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="ray.sant_0">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="adrielylrs">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="garotin_ducorte">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="_nataliamoreira25">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="weslley.souza46">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="mirellasyz_">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="julinhaa.3333">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="hellen_r.patty">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="sousaa_camiliane">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="eduardamarcia_">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="oaduda__">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="ruansiilva_7">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="rodrigues.danielasoares">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="_guiilherme7">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="bekadinizz">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="jonmarcuz">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="kristal_acai">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="docortefe">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="tiago_rodrigues_59">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="twv.deyse">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="brunier_freitas">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="douglaaas.20">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="jaamile__4">
+  <data key="d0">1</data>
+  <data key="d1">True</data>
+  <data key="d2">False</data>
+</node>
+<node id="eeublessed">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dege91_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cf.kayy7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jmdisfarce">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jamaica_556">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fael_3103">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pirez007_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="s4lomao3_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="r.sete762">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mael._21">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="zeqx.tatto0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="abencoado_tc3">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dfe_27">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="secretbyjjulia_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="joven_rique">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fellipealvss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dugrausk">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_7_silvaxzreserva">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="amandalimz__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lcfe_7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eow_bld">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="23__kauan">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="tnfieel7_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_pretinhah_08">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mikaellycastroo_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mtzsxww">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="deryckbarbeiro">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rsv.pkn7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="duduzx2.0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marco1914__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mtfe2.e">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="italobarbershop00">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jmclass2025">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dzbarbeiro0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kauealvess492">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="__eemiilly">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="voyagedamidia_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="priv.thayna22">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sabrinaa_sillvaa_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="adri.ana49923">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pedro_levi.01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="forro_de_favela_556">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pietrorodriguesmariano">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="7c___46">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ferreiraof__002">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="m_sttefany_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="aninhadesigner9">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jocilanealmeida242">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_kevynoliveira">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="000021al">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_pratasdeafrodite">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jsd.duarte23">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vitiin.__7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="drianaraimunda">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="h12noveseis">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="__feemdeus_33_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="conde_feijo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="leonardomorais.7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="abencoado_5567">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="s__santos_sc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="familia_geladao">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="glautonfrancisco">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kaick82_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="warlleybryan7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dududatuf67">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ana_celia2401">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jacks0n_silva0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="maraa_.3">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marques_bnz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="___clebynha01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alenquerkelly">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eooo_conhecido">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="matheusreserva03">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_07tico">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gbiel_82">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="clara_n0gueir4_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="karinebarbosa09">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ciliosgeovanalimaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jamilysw">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dimenor23__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rrayzk_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pedras_de_fortal085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="felipefarias06_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mydailysste">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lemos__veiculos">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alveess_th">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cearamoroficial">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cearensepessoal">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="xx_kaylane085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lojaanna_fashion">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_ketleyl">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="laysilva948">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="evechinelas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="guezzes_nails">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="000th.ay">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="diguinha_a_fuleira_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ruan_cls2">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="saibotlx085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kaah_braid093">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="thai_silvx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="tookyoo_b">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="__endrew.09">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sheisticia777">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vivi_sousaa085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vivi.ismaelyy">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_dailyznmarii">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ed.marcs">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="giiih__sena">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_ronnisz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mikaf02_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="annaasx.0_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="biguletion">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_isabehllez7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="use.mansamusa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="badgallore">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="karencbrrs">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="comopodemuitoestilo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="iaipopulacao">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="barbaramona_lisa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="joycesales0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="duda_balletcl">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gordinho.das.bixinhas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_rfperfumaria">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="r_ncosmeticos">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="setdaschavosas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="soldamalina_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="claubraidss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="aj_store_moda_feminina">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="brunogregorio0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mayaraasilv_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="leovmelo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ouhkayck">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gomess.arv">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="artenia_rolim">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cintia_frx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pvd._gabsxz7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="silvx2_00">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_rayane_1525">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="maria.luiza1914">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_willyanzin_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_oadavila36_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dudaaslva__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="paulapv58">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ysadora.ag">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="julia_hayraa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mntrzxvl.7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="brocadosnatigela">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="breno_ocr">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="diguinha_reserva8">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="plantao24horasce03">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_dlmariaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marieclaire7_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pretozeze">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="biaholandaoficial">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kaloniesun">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lucxnsc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="brasil.sah">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wr_tattoo_oficial">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="grego.arte">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="bruniin_tattoo_ofc_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="studio_lorasurf_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="friezafortal">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="talentosdaperifa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ianvr___">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vandalklyn">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="telepizzagranjaportugal">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_owdan">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="debochastore">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mr_lookperfeitoo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="bianca09948">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_dast._">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="del4nt">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="prii_teles">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="moises_emipe">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="studiocamilamendes">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pizzaria_e_sfirrariareal">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="v.o.s085_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="claraalbp">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="capitu_pretinha">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="amosaobraz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vieira16.ofc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="feuvalenca">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="yasmiin.pe">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eulaviniaa0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="akveneza">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ferreiraa.driver">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rafaelsanttanaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="luxeseduza">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="shoppdasmakes">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="bujazin">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fvckliraa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="usee.thaii">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="riscoflow">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marreirooo_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="divinoo.sabor25">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="guiilhermetattoo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gustavo.cortees">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="caua_ribeiro22">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="distribuidoradoscosmeticos">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="qualiphonece">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_quiropratica">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rog_ink">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nazusushi">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="anteesdosolsepor">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pizzaria.real">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="revolucao_em_acao">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_viitooria__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="raffaelazx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="luxury.fashion.br">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="felipinho_o_criador">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pequenoluxo.cosmeticos">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_nayara__fariax">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eobnnevida">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="boutiquelaristore_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_neguiinrlk">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="biiancaa_monteiro">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="deyvisonsilvva">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kenner">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="7roinujs">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="guethodanceposse">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sons.perifa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kfs0.9">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mayte.lie">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="an4mell">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_pdr7wz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="__22livinhoo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vivamc.original">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wouerstore">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="baddiebrcho">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="naandabynails">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dutramajuu">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="euandersonoliv">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="annamartyns6251">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ruthdelly_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nels0n_rodrigues">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="thalia.piercerr">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_aanndrade7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nathaliavalente">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="fernandes_frrs">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="brababeauty_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_karolline.sant0s">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="breno_dias777">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kaellyomg">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nareal2000">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="faitloja">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mry.aanx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="k4hlima">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="afrogeek_fcnb">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="usepink_0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="geraldo23_gringoklr">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cleany_limaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cabelin1vs">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fran_moura20">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_coyote22">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="leoonardo.lopes">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="unhasbycorajosa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="caioox_085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vitoria_lubak">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gillvan.tattoo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="patrik__tiel">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="maryvibraids">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="phessenzatattoo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="palominha_biz110">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mcvtmcvt">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="neggobuja">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sunarte">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="taylor_1saac">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="afreekassia">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="biabless">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="juninresistencia">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="studiobraidsduds">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sambaile_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dailydajoyyc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mandatrancas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_mus4xx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="renaanmakeup">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="manuuu_olivv">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="acheinapreta">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="supersaiyajorge">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_breno.gb">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lais_amorim77">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gatapreta.__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="crwsing_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="tabacaria_ta_na_mente">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marisantb">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="thedaysdaliila">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vt.ruann">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="bigosujeito">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rebecka_castaneda">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ellydesigner_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="x__suellen">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="moniky_ml">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="afrofuturistacearense">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="yara_teixeira">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="becaazzevedo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kzenrique._">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dav1.xyz_7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="erikasoares.m">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_haridade91">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vanessaansc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="renan_0915">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mente.fria_7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="a.annesilvaa_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="olliveirax.ln">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jlss_sccp">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eulaliarpontes">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gordao_085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="0hanna.santos">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rogeliane_soares">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="joanaribeirooliveira283">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="naldasilva04">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="miguelsousa2903">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="malvolla">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="janaelma0801">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nicolly__menezess">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="milene_soares01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lorenaabarross">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="bre_nabezerra">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ursorodrigues33">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="maria_eridan_cabelereira">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="priiv_.biia01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="martinsemanuelasoares">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_jkzin7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rogerioeduardodasilvaeduardo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="thamysilv.1">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="victhor_fernandesss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gledson_lucio">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_biankaa02">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vtdatc07_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="livianne_____">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="giovanna.tvrx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="iarleymello_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lukinhaszx7_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wanessapaivads">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marquess.556">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ceciliaysz_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lorranyz_7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="m.claaraxs">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cleilsonmello11">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lays_agarciaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="renebernardo40">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jennixdz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vitor_silva03">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="s.fferreiira">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="coost7_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="yxramz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="laublessed7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fb7original">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="leandro07silva_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kn____773">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ketlen___xz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="k.kauan77">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rodrigoaraujo62">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lucasbarbeiro_1">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="blzin_x7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="anderson_nr5">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="saraa.0f">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="renararcj">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pvdinizz._">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mariashamyra_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="tabacaria.trevo_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pivavorov4">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_eduardasntss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="izasipiaow0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="diariodalinaa_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="phyrlo_.0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="tassyana_21">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ssilvsamarina_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ana.martinezs2">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="matheusret_9">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="teix.eira3512">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rosadinizc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dnizrzerva">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alenunes.__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="isaralima__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="paulovtmz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mv_sousa7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="linaamorim__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="necy.diniz.988">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eadapaz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="g.estefanyyy">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rengafpc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="aqueletaldaily">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cibel.ydinizz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eu_dadysipiao">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="raiilane_bragaa01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="7_maellzin">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mlk_adr_iel">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="luquinhas_8406">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="raissasouza_23">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ketali_freitas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kael_alvesx5">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="davinojosa.s">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_kessyasousa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="franciscoanardier">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jcbs_07">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="franklin_.d">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="josee_marcos">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jackson.moraiss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="damisilva4650">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nixson_oliveira">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="camilafrndsl">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="brendesonl">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="julio_nov4">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sabrinna_souza2">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mk_n_i_c_o_l_a_s">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="daia.ne39l">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="franciadeson">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wendylaviniaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fensousa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ks.lashdesign">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alisson_ribeirol">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="elidianalopescosta">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="elidianelopes_25">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="l.vieiraa01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eduardoosilvaa07">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_gilsantos9">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eu_cafeina">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_franfreiitas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marialopescostas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="a.claralandim_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dudatorezant">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_vitoriadinizzz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="deboralopesdacostaandrade">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="deehandrade_oficial">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kezia.peres_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wilktt">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="geilsonsiilva">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fifia.bjj">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="hrex.85">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alefmachdo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wedersonfreitas7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mateus_villar27">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="everton_wx77">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="joao.vittorr01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="elianalves98">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marcioalberto2024">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="franciane_arthur">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="luana.silva7654">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_cleristonnunes">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="medusaxx.xs">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rosinetedinizz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="flavio_lcosta">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rafaely.sl">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mabel.srocha">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_yfernando">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_ari_lopes">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="priscila_dias1992">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gessycaaa_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eduardasantiagoss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="riann.barros_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ducediniz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="afiliadashope37">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="camile_teixeira246">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="danyandrade20">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wiltontdv">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_liviamoraiss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="phziin085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="israelprefeito">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="elanelacerdamakeup">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="__.souzaa11">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="flaviaviieira01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fmatos99">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vtzinnz11">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="copa_cruzeirofutsal">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cibellearaujo5">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="umaadrielly_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="bieeel_gomes_16">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="karlaa_erina">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vitoriasiilva111">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="r.kauann">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jardim_fluminense">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="caiojuanm">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="clarh_gomes">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mariaah__03">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mar.y.dudx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="janaa_andrade_17">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rayo_0_8_5">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="chico.talyson7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="goleirovictor01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jacksonferreira9441">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lobosdoparque_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ea_pracafc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="andersonneiff">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="insaneshayne1">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="ishowspeed">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="ncls.sousa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="leoceara">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="erickpulga">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="nordeste.rp">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="escutorapdeanime">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="thebigcat.project">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="7mzoficial">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="endrick">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="vitor_roque9">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="veigh">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="_.piv4">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kingsleague_br">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="x1do.bairro">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="veloso.lucas_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="mah.alv35">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="everlly5651">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="maria_victoria__s64">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="silva07__xz7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sidddyn">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="henriquecsc79">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mikaely_.xyv_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_nuness18_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lzn_.sousa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_eduardofsoares">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_rlk.matheuss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="danielasousa4617">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="liviaslvr._">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dl_.reser">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_saylinxt">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alejandro.silva91">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="j_henry023">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="aquinosdelicias">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="feli.pesilva1679">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="felipe_luzz12">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ranys_pesadelo10">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="marciafelix343">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kauaan4__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="euliviasgarcia_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ojosue.09">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sabrynasilvaxz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mg_salute">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nettinxz7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="hndrake46">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="werlisonxz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="anaka_ilany">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="danieldunglas1989">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="daninxz01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="roots05_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="anaadaily7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mg.love085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lays.matos00">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="barbeiro_pd">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="areaderiscorec">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ferreeira_sx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="renatofranc__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="portugues_jb">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_ntzim_7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_____7707__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dnducorte7_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="clrs.008">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_vitoriia__18">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="robeertaaz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="franbrito480">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="j_souusa85">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="andiin.07">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="2218paty">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alicealves3110">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="albuquerquee.viviane">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dennis_barroso96">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lane_silva.28">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="srt_sereia_00">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="11_martiins_andressah">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gg152902">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="larissa_souhza">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ramo.n7201">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="j.silvaaa007">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vitorya.carlla2">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_rayhsantoos">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="f.clevia_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wsdograu244">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="victtorya_soraya">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_duda415">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mislanya.cst">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jamile.rodrigues22">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="xlaanny">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="thiffany__0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_sousa10_agbk">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="topsdelicia_da_erika">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vitorkevin085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kar3nsousa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nanan.exe">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lauur.sst">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="emyy_karlla">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="darlan_zxx7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="zeus77_3">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kevin__lucws">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="luanang__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="maftx_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="davimangeth">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="__rafaela_freitas">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="denaville">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_yur1.z">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jacksonnzx7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="willlgoat">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sobral_xv">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="japo_negro_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wilamemoreira18">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="domzzinha">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dihsena_36">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gzim__34">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="day_moda_fitnesss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="caio.hxz7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pvd.deyzinha">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="leeska_silvaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sosiamkzx">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rita_santos_jj">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kauebarbosa08">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="os_mercenarios17">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="itsmandsz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dailly_da_ritinhaj">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="085_flavio__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_1ana_livia">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eu.g4bs__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fernandes.hf">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="silva.aldenisa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jorgecazz___">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jnzadda7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="romulo_santos_85">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="eoln_.1">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mtzinx077">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="willsmith">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="iguinho69_job">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">True</data>
+</node>
+<node id="_idaiasmello_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mairtamarcia">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="bibia_08555">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="g.futsal_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wk_wendyyy">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="___reservafutebol">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="allan_sg17">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="emanuel.davyd007">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="realmilan._">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="bibianaills">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="andreza_limax1">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="desapegosdacler">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="m.fabyolaa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="maduuh._00">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="desativado___771">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="layaneex_777">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vt_enzzoo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wagnerzenn">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="correiaalzenira">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="jn_77085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pretinha_.snntt">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="japiinha085">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nyltonluciana_ofc">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="natasha_085_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_laryssawx_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gleicyane588">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="silvaax_00_0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="r.sousa2056">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="juliaag0_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="milano_martins">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="___off.kl">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="noeliagoncalves_4">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="odalha2024">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gabrielaalvs.17">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cf_kyarinhaa0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="th.do.sqr">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_nkzim2.0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="juniorallvesz">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="silva.174marcelo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="annaagmss7_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cibelly__mayra">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ozeias6907">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="karine__silvaaa_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lucimaraax">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="m_alice.dsilva">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kauli_18">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="use_millimar">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="horadeacai_delivery">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="morenah_sqr">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fernando_glauber777">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rael_car2000">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="italo_silva_____">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="evelyn_1918_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="janaina_almeida08">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="rafaaramos09">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mariele.albuquerquee">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vicwz78">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lavajatolm105">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="canddduda">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mateus.feitosa.77964">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="wendyluiza.__">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="lanio_pereiraa">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="dailly_dageise">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="pizzariajatoba">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="vivi.salvino.3">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="_geise69">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="tyttshirts">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="naelyy_lima2">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="fabysecretss">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="nicolas_sqr7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="cm_morais199">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="stefannya632">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="alyson_silva96">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="7.marcelosilva">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="ymar1a">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="thayna__900">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="kilvi_any">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="daillyy_rebeca">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="anavitoriaalves968">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="filho_do_altissimo01992">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sayonara_gomes0">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="1lettycia">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="merceariaemporiodo">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="mara_45_dm">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="a_ribeirox01">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="sther_slv7">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<node id="gcconceito_">
+  <data key="d0">2</data>
+  <data key="d1">False</data>
+  <data key="d2">False</data>
+</node>
+<edge source="pedroemrx_" target="_gnclvs000">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="santx_adrian021">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="ruansiilva_7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="l1viane__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="santtos_ofc19">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="ray.sant_0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="sousaa_camiliane">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="brunier_freitas">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedroemrx_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_gnclvs000" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="m.allenkar" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="santx_adrian021" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="santx_adrian021" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="erickzin_xp_77" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="santtos_ofc19" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dennis_sqr" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="adyla_mariaa" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="l1viane__" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ray.sant_0" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="adrielylrs" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="mtzsxww">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="abencoado_tc3">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="eeublessed">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="jmdisfarce">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="dege91_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="deryckbarbeiro">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="rsv.pkn7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="duduzx2.0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="mael._21">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="marco1914__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="pirez007_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="mtfe2.e">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="italobarbershop00">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="jmclass2025">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="tnfieel7_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="dzbarbeiro0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="kauealvess492">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="zeqx.tatto0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="amandalimz__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="jamaica_556">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="__eemiilly">
+  <data key="d3">follows</data>
+</edge>
+<edge source="garotin_ducorte" target="r.sete762">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_nataliamoreira25" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_nataliamoreira25" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="weslley.souza46" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mirellasyz_" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="julinhaa.3333" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="jamilysw">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="dimenor23__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="rrayzk_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="pedras_de_fortal085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="priv.thayna22">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="pedro_levi.01">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="ferreiraof__002">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="kauealvess492">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="felipefarias06_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="mydailysste">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="voyagedamidia_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="lemos__veiculos">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="alveess_th">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="cearamoroficial">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="cearensepessoal">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="xx_kaylane085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="lojaanna_fashion">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="m_sttefany_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="_ketleyl">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="laysilva948">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="evechinelas">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="guezzes_nails">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="000th.ay">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="diguinha_a_fuleira_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hellen_r.patty" target="ruan_cls2">
+  <data key="d3">follows</data>
+</edge>
+<edge source="sousaa_camiliane" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eduardamarcia_" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="use.mansamusa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="badgallore">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="saibotlx085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="karencbrrs">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="comopodemuitoestilo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="iaipopulacao">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="barbaramona_lisa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="joycesales0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="duda_balletcl">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="gordinho.das.bixinhas">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_rfperfumaria">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="r_ncosmeticos">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="setdaschavosas">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="soldamalina_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="claubraidss">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="aj_store_moda_feminina">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="brunogregorio0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="mayaraasilv_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="leovmelo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="ouhkayck">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="gomess.arv">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="artenia_rolim">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="cintia_frx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="pvd._gabsxz7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="vivi.ismaelyy">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="silvx2_00">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_rayane_1525">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="maria.luiza1914">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_willyanzin_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_oadavila36_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="vivi_sousaa085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="dudaaslva__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="paulapv58">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="thai_silvx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="annaasx.0_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="ysadora.ag">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="julia_hayraa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="mntrzxvl.7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="brocadosnatigela">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="breno_ocr">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="diguinha_reserva8">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="diguinha_a_fuleira_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="plantao24horasce03">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_dlmariaa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="marieclaire7_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="pretozeze">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="biaholandaoficial">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="kaloniesun">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="lucxnsc">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="brasil.sah">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="wr_tattoo_oficial">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="grego.arte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="bruniin_tattoo_ofc_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="studio_lorasurf_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="friezafortal">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="talentosdaperifa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="ianvr___">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="vandalklyn">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="telepizzagranjaportugal">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_owdan">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="debochastore">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="mr_lookperfeitoo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="bianca09948">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_dast._">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="del4nt">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="prii_teles">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="moises_emipe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="studiocamilamendes">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="pizzaria_e_sfirrariareal">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="v.o.s085_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="claraalbp">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="capitu_pretinha">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="amosaobraz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="vieira16.ofc">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="feuvalenca">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="yasmiin.pe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="eulaviniaa0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="akveneza">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="ferreiraa.driver">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="rafaelsanttanaa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="luxeseduza">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="shoppdasmakes">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="bujazin">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="fvckliraa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="usee.thaii">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="riscoflow">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="marreirooo_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="divinoo.sabor25">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="guiilhermetattoo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="gustavo.cortees">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="caua_ribeiro22">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="distribuidoradoscosmeticos">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="qualiphonece">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_quiropratica">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="rog_ink">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="nazusushi">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="anteesdosolsepor">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="pizzaria.real">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="revolucao_em_acao">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_viitooria__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="raffaelazx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="luxury.fashion.br">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="felipinho_o_criador">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="pequenoluxo.cosmeticos">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_nayara__fariax">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="eobnnevida">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="boutiquelaristore_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="sheisticia777">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_neguiinrlk">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="biiancaa_monteiro">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="deyvisonsilvva">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="kenner">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="7roinujs">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="guethodanceposse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="pedroemrx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="sons.perifa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="kfs0.9">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="mayte.lie">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="an4mell">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_pdr7wz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="__22livinhoo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="tookyoo_b">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="vivamc.original">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="wouerstore">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="baddiebrcho">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="naandabynails">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="dutramajuu">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="euandersonoliv">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="annamartyns6251">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="ruthdelly_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="nels0n_rodrigues">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="thalia.piercerr">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_aanndrade7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="nathaliavalente">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="fernandes_frrs">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="brababeauty_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_karolline.sant0s">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="breno_dias777">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="giiih__sena">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="kaellyomg">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="nareal2000">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="faitloja">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="mry.aanx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="k4hlima">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="afrogeek_fcnb">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="usepink_0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="geraldo23_gringoklr">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="cleany_limaa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="cabelin1vs">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="fran_moura20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_coyote22">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="leoonardo.lopes">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="unhasbycorajosa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="caioox_085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="vitoria_lubak">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="gillvan.tattoo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="patrik__tiel">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="maryvibraids">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="phessenzatattoo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="palominha_biz110">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="mcvtmcvt">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="neggobuja">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="sunarte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="taylor_1saac">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="afreekassia">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="biabless">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="juninresistencia">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="studiobraidsduds">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="sambaile_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="dailydajoyyc">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="mandatrancas">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_mus4xx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="renaanmakeup">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="manuuu_olivv">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="acheinapreta">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="supersaiyajorge">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="_breno.gb">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="lais_amorim77">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="gatapreta.__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="crwsing_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="tabacaria_ta_na_mente">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="marisantb">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="thedaysdaliila">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="vt.ruann">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="bigosujeito">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="rebecka_castaneda">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="ellydesigner_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="x__suellen">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="moniky_ml">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="afrofuturistacearense">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="yara_teixeira">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="becaazzevedo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="oaduda__" target="kzenrique._">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="erikasoares.m">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="priiv_.biia01">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="martinsemanuelasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="mente.fria_7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="vanessaansc">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="_haridade91">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="renan_0915">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="a.annesilvaa_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="nicolly__menezess">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="gordao_085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="_jkzin7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="malvolla">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="rogeliane_soares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="olliveirax.ln">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="ursorodrigues33">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="rogerioeduardodasilvaeduardo">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="naldasilva04">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="joanaribeirooliveira283">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="thamysilv.1">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="milene_soares01">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rodrigues.danielasoares" target="victhor_fernandesss">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="m.claaraxs">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="laublessed7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="renebernardo40">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="giovanna.tvrx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="fb7original">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="leandro07silva_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="gledson_lucio">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="kn____773">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="lorranyz_7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="vtdatc07_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="iarleymello_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="_biankaa02">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="ketlen___xz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="k.kauan77">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="ceciliaysz_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="rodrigoaraujo62">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="s.fferreiira">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="lucasbarbeiro_1">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="marquess.556">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="blzin_x7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="anderson_nr5">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="saraa.0f">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_guiilherme7" target="renararcj">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="_eduardasntss">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="pivavorov4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="mariashamyra_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="mlk_adr_iel">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="paulovtmz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="rosadinizc">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="teix.eira3512">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="pvdinizz._">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="julio_nov4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="tabacaria.trevo_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="7_maellzin">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="ana.martinezs2">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="eu_dadysipiao">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="_vitoriadinizzz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="izasipiaow0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="phziin085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="fensousa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="elidianalopescosta">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="israelprefeito">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="tassyana_21">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="wendylaviniaa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="fifia.bjj">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bekadinizz" target="elanelacerdamakeup">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="lobosdoparque_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="__.souzaa11">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="ea_pracafc">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="gordao_085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="_eduardasntss">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="andersonneiff">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="insaneshayne1">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="jardim_fluminense">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="ishowspeed">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="ncls.sousa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="leoceara">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="erickpulga">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="nordeste.rp">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="escutorapdeanime">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="mariashamyra_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="thebigcat.project">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="vtzinnz11">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="7mzoficial">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="endrick">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="vitor_roque9">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="veigh">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="_.piv4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="kingsleague_br">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="x1do.bairro">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jonmarcuz" target="veloso.lucas_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="maria_victoria__s64">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="dege91_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="dl_.reser">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="_saylinxt">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="sidddyn">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="alejandro.silva91">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="j_henry023">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="aquinosdelicias">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="feli.pesilva1679">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="felipe_luzz12">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="ranys_pesadelo10">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="everlly5651">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="marciafelix343">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="kauaan4__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="euliviasgarcia_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="ojosue.09">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="mah.alv35">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="sabrynasilvaxz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kristal_acai" target="mg_salute">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="hndrake46">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="areaderiscorec">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="ferreeira_sx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="danieldunglas1989">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="mg.love085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="renatofranc__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="zeqx.tatto0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="portugues_jb">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="_ntzim_7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="_____7707__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="werlisonxz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="dnducorte7_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="clrs.008">
+  <data key="d3">follows</data>
+</edge>
+<edge source="docortefe" target="anaadaily7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="ramo.n7201">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="j.silvaaa007">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="vitorya.carlla2">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="2218paty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="_rayhsantoos">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="f.clevia_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="wsdograu244">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="victtorya_soraya">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="_duda415">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="mislanya.cst">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="jamile.rodrigues22">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="xlaanny">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="lane_silva.28">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="dnducorte7_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="vtdatc07_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="thiffany__0">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="_sousa10_agbk">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="topsdelicia_da_erika">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="robeertaaz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="vitorkevin085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tiago_rodrigues_59" target="kar3nsousa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="nanan.exe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="davimangeth">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="j_henry023">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="willlgoat">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="wilamemoreira18">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="zeus77_3">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="jacksonnzx7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="domzzinha">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="kevin__lucws">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="dihsena_36">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="gzim__34">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="day_moda_fitnesss">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="sobral_xv">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="caio.hxz7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="pvd.deyzinha">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="leeska_silvaa">
+  <data key="d3">follows</data>
+</edge>
+<edge source="twv.deyse" target="sosiamkzx">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="__.souzaa11">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="os_mercenarios17">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="vtzinnz11">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="eoln_.1">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="mtzinx077">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="rita_santos_jj">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="kauebarbosa08">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="willsmith">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="085_flavio__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="iguinho69_job">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="_idaiasmello_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="jorgecazz___">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="jnzadda7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="mairtamarcia">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="0hanna.santos">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="bibia_08555">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="felipe_luzz12">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="g.futsal_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="wk_wendyyy">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="___reservafutebol">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="allan_sg17">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="emanuel.davyd007">
+  <data key="d3">follows</data>
+</edge>
+<edge source="douglaaas.20" target="realmilan._">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="bibianaills">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="andreza_limax1">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="fabysecretss">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="layaneex_777">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="s4lomao3_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="maduuh._00">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="juniorallvesz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="mariele.albuquerquee">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="morenah_sqr">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="cibelly__mayra">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="_laryssawx_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="odalha2024">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="nyltonluciana_ofc">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="ymar1a">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="kauli_18">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="jn_77085">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="1lettycia">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="juliaag0_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="sther_slv7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="gcconceito_">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="mente.fria_7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jaamile__4" target="correiaalzenira">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eeublessed" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dege91_" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dege91_" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="cf.kayy7" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jmdisfarce" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jamaica_556" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fael_3103" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fael_3103" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fael_3103" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pirez007_" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="s4lomao3_" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="s4lomao3_" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="s4lomao3_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="r.sete762" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mael._21" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="zeqx.tatto0" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="zeqx.tatto0" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="abencoado_tc3" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dfe_27" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="secretbyjjulia_" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="joven_rique" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fellipealvss" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dugrausk" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_7_silvaxzreserva" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_7_silvaxzreserva" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="amandalimz__" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lcfe_7" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eow_bld" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="23__kauan" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="23__kauan" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tnfieel7_" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_pretinhah_08" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mikaellycastroo_" target="garotin_ducorte">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dzbarbeiro0" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dzbarbeiro0" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="voyagedamidia_" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="priv.thayna22" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="sabrinaa_sillvaa_" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="adri.ana49923" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pedro_levi.01" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="forro_de_favela_556" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pietrorodriguesmariano" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="7c___46" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ferreiraof__002" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="m_sttefany_" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="aninhadesigner9" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jocilanealmeida242" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_kevynoliveira" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="000021al" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_pratasdeafrodite" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jsd.duarte23" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vitiin.__7" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="drianaraimunda" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="h12noveseis" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="__feemdeus_33_" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="conde_feijo" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="leonardomorais.7" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="abencoado_5567" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="s__santos_sc" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="familia_geladao" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="glautonfrancisco" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kaick82_" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="warlleybryan7" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dududatuf67" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ana_celia2401" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jacks0n_silva0" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jacks0n_silva0" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="maraa_.3" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="marques_bnz" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="___clebynha01" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="alenquerkelly" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eooo_conhecido" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eooo_conhecido" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="matheusreserva03" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_07tico" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="gbiel_82" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="clara_n0gueir4_" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="karinebarbosa09" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ciliosgeovanalimaa" target="hellen_r.patty">
+  <data key="d3">follows</data>
+</edge>
+<edge source="laysilva948" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="saibotlx085" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kaah_braid093" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="thai_silvx" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tookyoo_b" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="__endrew.09" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="sheisticia777" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vivi_sousaa085" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vivi.ismaelyy" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_dailyznmarii" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ed.marcs" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="giiih__sena" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_ronnisz" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mikaf02_" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="annaasx.0_" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="biguletion" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_isabehllez7" target="oaduda__">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dav1.xyz_7" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="erikasoares.m" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_haridade91" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vanessaansc" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="renan_0915" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mente.fria_7" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="a.annesilvaa_" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="olliveirax.ln" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jlss_sccp" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eulaliarpontes" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="gordao_085" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="0hanna.santos" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="0hanna.santos" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rogeliane_soares" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="joanaribeirooliveira283" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="naldasilva04" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="miguelsousa2903" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="malvolla" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="janaelma0801" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="nicolly__menezess" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="milene_soares01" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lorenaabarross" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bre_nabezerra" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ursorodrigues33" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="maria_eridan_cabelereira" target="rodrigues.danielasoares">
+  <data key="d3">follows</data>
+</edge>
+<edge source="gledson_lucio" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_biankaa02" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vtdatc07_" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vtdatc07_" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="livianne_____" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="giovanna.tvrx" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="iarleymello_" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lukinhaszx7_" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="wanessapaivads" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="marquess.556" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ceciliaysz_" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lorranyz_7" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="m.claaraxs" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="cleilsonmello11" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lays_agarciaa" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="renebernardo40" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jennixdz" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vitor_silva03" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="s.fferreiira" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="coost7_" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="yxramz" target="_guiilherme7">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pvdinizz._" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mariashamyra_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mariashamyra_" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tabacaria.trevo_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pivavorov4" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_eduardasntss" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_eduardasntss" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="izasipiaow0" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="diariodalinaa_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="phyrlo_.0" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tassyana_21" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ssilvsamarina_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ana.martinezs2" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="matheusret_9" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="teix.eira3512" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rosadinizc" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dnizrzerva" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="alenunes.__" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="isaralima__" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="paulovtmz" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mv_sousa7" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="linaamorim__" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="necy.diniz.988" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eadapaz" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="g.estefanyyy" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rengafpc" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="aqueletaldaily" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="cibel.ydinizz" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eu_dadysipiao" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="raiilane_bragaa01" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="7_maellzin" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mlk_adr_iel" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="luquinhas_8406" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="raissasouza_23" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ketali_freitas" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kael_alvesx5" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="davinojosa.s" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="davinojosa.s" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_kessyasousa" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="franciscoanardier" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jcbs_07" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="franklin_.d" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="josee_marcos" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jackson.moraiss" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="damisilva4650" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="nixson_oliveira" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="camilafrndsl" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="brendesonl" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="julio_nov4" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="sabrinna_souza2" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mk_n_i_c_o_l_a_s" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="daia.ne39l" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="franciadeson" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="wendylaviniaa" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fensousa" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ks.lashdesign" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="alisson_ribeirol" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="elidianalopescosta" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="elidianelopes_25" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="l.vieiraa01" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eduardoosilvaa07" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_gilsantos9" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eu_cafeina" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_franfreiitas" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="marialopescostas" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="a.claralandim_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dudatorezant" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_vitoriadinizzz" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="deboralopesdacostaandrade" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="deehandrade_oficial" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kezia.peres_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="wilktt" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="geilsonsiilva" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fifia.bjj" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hrex.85" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="alefmachdo" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="wedersonfreitas7" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mateus_villar27" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="everton_wx77" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="joao.vittorr01" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="elianalves98" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="marcioalberto2024" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="franciane_arthur" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="luana.silva7654" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_cleristonnunes" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="medusaxx.xs" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rosinetedinizz" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="flavio_lcosta" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rafaely.sl" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mabel.srocha" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_yfernando" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_ari_lopes" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="priscila_dias1992" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="gessycaaa_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eduardasantiagoss" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="riann.barros_" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ducediniz" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="afiliadashope37" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="camile_teixeira246" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="danyandrade20" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="wiltontdv" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_liviamoraiss" target="bekadinizz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="__.souzaa11" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="__.souzaa11" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="__.souzaa11" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="flaviaviieira01" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fmatos99" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vtzinnz11" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vtzinnz11" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="copa_cruzeirofutsal" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="cibellearaujo5" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="umaadrielly_" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="umaadrielly_" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bieeel_gomes_16" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="karlaa_erina" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vitoriasiilva111" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="r.kauann" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jardim_fluminense" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="caiojuanm" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="clarh_gomes" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mariaah__03" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mar.y.dudx" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="janaa_andrade_17" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rayo_0_8_5" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="chico.talyson7" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="goleirovictor01" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jacksonferreira9441" target="jonmarcuz">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mah.alv35" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="everlly5651" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="maria_victoria__s64" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="silva07__xz7" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="sidddyn" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="henriquecsc79" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mikaely_.xyv_" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_nuness18_" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lzn_.sousa" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_eduardofsoares" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_rlk.matheuss" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="danielasousa4617" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="liviaslvr._" target="kristal_acai">
+  <data key="d3">follows</data>
+</edge>
+<edge source="alejandro.silva91" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="j_henry023" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="nettinxz7" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="hndrake46" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="werlisonxz" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="anaka_ilany" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="danieldunglas1989" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="daninxz01" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="roots05_" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="anaadaily7" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mg.love085" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lays.matos00" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="barbeiro_pd" target="docortefe">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dnducorte7_" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_vitoriia__18" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="robeertaaz" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="franbrito480" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="j_souusa85" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="andiin.07" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="2218paty" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="alicealves3110" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="albuquerquee.viviane" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dennis_barroso96" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lane_silva.28" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="srt_sereia_00" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="11_martiins_andressah" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="gg152902" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="larissa_souhza" target="tiago_rodrigues_59">
+  <data key="d3">follows</data>
+</edge>
+<edge source="nanan.exe" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lauur.sst" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="emyy_karlla" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="darlan_zxx7" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="zeus77_3" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kevin__lucws" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="luanang__" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="maftx_" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="davimangeth" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="__rafaela_freitas" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="__rafaela_freitas" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="denaville" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_yur1.z" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jacksonnzx7" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="willlgoat" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="sobral_xv" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="japo_negro_" target="twv.deyse">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rita_santos_jj" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kauebarbosa08" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="os_mercenarios17" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="itsmandsz" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dailly_da_ritinhaj" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="085_flavio__" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_1ana_livia" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="eu.g4bs__" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fernandes.hf" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="silva.aldenisa" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jorgecazz___" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jnzadda7" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="romulo_santos_85" target="douglaaas.20">
+  <data key="d3">follows</data>
+</edge>
+<edge source="bibianaills" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="andreza_limax1" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="desapegosdacler" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="m.fabyolaa" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="maduuh._00" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="desativado___771" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="layaneex_777" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vt_enzzoo" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="wagnerzenn" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="correiaalzenira" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="jn_77085" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pretinha_.snntt" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="japiinha085" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="nyltonluciana_ofc" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="natasha_085_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_laryssawx_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="gleicyane588" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="silvaax_00_0" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="r.sousa2056" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="juliaag0_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="milano_martins" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="___off.kl" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="noeliagoncalves_4" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="odalha2024" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="gabrielaalvs.17" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="cf_kyarinhaa0" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="th.do.sqr" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_nkzim2.0" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="juniorallvesz" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="silva.174marcelo" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="annaagmss7_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="cibelly__mayra" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ozeias6907" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="karine__silvaaa_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lucimaraax" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="m_alice.dsilva" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kauli_18" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="use_millimar" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="horadeacai_delivery" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="morenah_sqr" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fernando_glauber777" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rael_car2000" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="italo_silva_____" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="evelyn_1918_" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="janaina_almeida08" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="rafaaramos09" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mariele.albuquerquee" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vicwz78" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lavajatolm105" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="canddduda" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mateus.feitosa.77964" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="wendyluiza.__" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="lanio_pereiraa" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="dailly_dageise" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="pizzariajatoba" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="vivi.salvino.3" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="_geise69" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="tyttshirts" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="naelyy_lima2" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="fabysecretss" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="nicolas_sqr7" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="cm_morais199" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="stefannya632" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="alyson_silva96" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="7.marcelosilva" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="ymar1a" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="thayna__900" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="kilvi_any" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="daillyy_rebeca" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="anavitoriaalves968" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="filho_do_altissimo01992" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="sayonara_gomes0" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="1lettycia" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="merceariaemporiodo" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="mara_45_dm" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+<edge source="a_ribeirox01" target="jaamile__4">
+  <data key="d3">follows</data>
+</edge>
+</graph></graphml>

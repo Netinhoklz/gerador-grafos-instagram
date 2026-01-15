@@ -1,0 +1,689 @@
+2025-12-13 19:55:11,775 - INFO - ✅ Osintgram inicializado com sucesso!
+2025-12-13 19:55:11,779 - INFO - 
+############################################################
+2025-12-13 19:55:11,780 - INFO - 🚀 Iniciando geração do grafo a partir de @neto.freitas18
+2025-12-13 19:55:11,780 - INFO - ############################################################
+
+2025-12-13 19:55:11,782 - INFO - 
+==================================================
+2025-12-13 19:55:11,783 - INFO - 📊 Coletando dados de @neto.freitas18 (profundidade: 0)
+2025-12-13 19:55:11,784 - INFO - ==================================================
+2025-12-13 19:55:11,787 - INFO - 👥 Buscando seguidores de @neto.freitas18...
+2025-12-13 19:55:18,311 - INFO - 🔍 Executando: followers para @neto.freitas18
+2025-12-13 19:55:19,226 - WARNING - ⚠️ Erro ao executar comando: Traceback (most recent call last):
+  File "C:\Users\netin\Downloads\Osintgram-master\Osintgram-master\main.py", line 9, in <module>
+    from src.hikercli import HikerCLI, hk
+  File "C:\Users\netin\Downloads\Osintgram-master\Osintgram-master\src\hikercli.py", line 12, in <module>
+    from geopy.geocoders import Nominatim
+ModuleNotFoundError: No module named 'geopy'
+
+2025-12-13 19:55:19,227 - INFO - 👤 Buscando quem @neto.freitas18 segue...
+2025-12-13 19:55:25,720 - INFO - 📁 Grafo exportado para: output\graph_partial.json
+2025-12-13 20:09:11,630 - INFO - 📂 Progresso carregado: 1 nós, 0 arestas
+2025-12-13 20:09:22,848 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-13 20:09:22,848 - INFO - 
+############################################################
+2025-12-13 20:09:22,849 - INFO - 🚀 Iniciando geração do grafo a partir de @neymarjr
+2025-12-13 20:09:22,849 - INFO - ############################################################
+
+2025-12-13 20:09:25,816 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-13 20:09:25,818 - WARNING - ⚠️ Não foi possível obter ID de @neymarjr
+2025-12-13 20:09:25,818 - INFO - 
+############################################################
+2025-12-13 20:09:25,819 - INFO - 🎉 Grafo gerado com sucesso!
+2025-12-13 20:09:25,819 - INFO - 📊 Total de nós: 2
+2025-12-13 20:09:25,820 - INFO - 🔗 Total de arestas: 0
+2025-12-13 20:09:25,820 - INFO - 📡 Requisições API: 1
+2025-12-13 20:09:25,821 - INFO - ⏱️ Tempo total: 0:00:02.968943
+2025-12-13 20:09:25,821 - INFO - ############################################################
+
+2025-12-13 20:09:25,823 - INFO - 📁 Grafo exportado para: output\graph.json
+2025-12-13 20:09:26,718 - INFO - 📁 Grafo GEXF exportado para: output\graph.gexf
+2025-12-13 20:09:26,747 - INFO - 📁 Grafo GraphML exportado para: output\graph.graphml
+2025-12-16 20:43:49,879 - INFO - 📂 Progresso carregado: 1 nós, 0 arestas
+2025-12-16 20:43:54,466 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 20:43:54,477 - INFO - 
+############################################################
+2025-12-16 20:43:54,477 - INFO - 🚀 Iniciando geração do grafo a partir de @neymarjr
+2025-12-16 20:43:54,477 - INFO - ############################################################
+
+2025-12-16 20:43:59,171 - INFO - ✅ Usuário @neymarjr encontrado (ID: 26669533)
+2025-12-16 20:43:59,172 - INFO - 
+==================================================
+2025-12-16 20:43:59,173 - INFO - 📊 Coletando dados de @neymarjr (profundidade: 0)
+2025-12-16 20:43:59,173 - INFO -    Seguidores: 231641652 | Seguindo: 1948
+2025-12-16 20:43:59,173 - INFO - ==================================================
+2025-12-16 20:43:59,174 - INFO - 👥 Buscando seguidores de @neymarjr...
+2025-12-16 20:44:01,674 - WARNING - ⚠️ Erro na API: 422 - {"detail":[{"type":"missing","loc":["query","user_id"],"msg":"Field required","input":null,"url":"https://errors.pydantic.dev/2.10/v/missing"}]}
+2025-12-16 20:44:01,675 - INFO - ✅ Obtidos 0 seguidores
+2025-12-16 20:44:01,675 - INFO - 👤 Buscando quem @neymarjr segue...
+2025-12-16 20:44:04,025 - WARNING - ⚠️ Erro na API: 422 - {"detail":[{"type":"missing","loc":["query","user_id"],"msg":"Field required","input":null,"url":"https://errors.pydantic.dev/2.10/v/missing"}]}
+2025-12-16 20:44:04,026 - INFO - ✅ Obtidos 0 seguindo
+2025-12-16 20:44:04,028 - INFO - ✅ @neymarjr: 0 seguidores, 0 seguindo
+2025-12-16 20:44:04,029 - INFO - 📈 Progresso: 2 nós, 0 arestas
+2025-12-16 20:44:04,030 - INFO - 📊 Requisições API: 3
+2025-12-16 20:44:04,030 - INFO - 
+############################################################
+2025-12-16 20:44:04,030 - INFO - 🎉 Grafo gerado com sucesso!
+2025-12-16 20:44:04,032 - INFO - 📊 Total de nós: 2
+2025-12-16 20:44:04,034 - INFO - 🔗 Total de arestas: 0
+2025-12-16 20:44:04,035 - INFO - 📡 Requisições API: 3
+2025-12-16 20:44:04,036 - INFO - ⏱️ Tempo total: 0:00:09.553433
+2025-12-16 20:44:04,038 - INFO - ############################################################
+
+2025-12-16 20:44:04,045 - INFO - 📁 Grafo exportado para: output\graph.json
+2025-12-16 20:44:05,672 - INFO - 📁 Grafo GEXF exportado para: output\graph.gexf
+2025-12-16 20:44:05,738 - INFO - 📁 Grafo GraphML exportado para: output\graph.graphml
+2025-12-16 20:47:39,689 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 20:47:39,689 - INFO - 
+############################################################
+2025-12-16 20:47:39,689 - INFO - 🚀 Iniciando geração do grafo a partir de @neto.freitas18
+2025-12-16 20:47:39,691 - INFO - ############################################################
+
+2025-12-16 20:47:43,679 - INFO - ✅ Usuário @neto.freitas18 encontrado (ID: 4316067992)
+2025-12-16 20:47:43,680 - WARNING - 🔒 @neto.freitas18 é um perfil privado. Pulando...
+2025-12-16 20:47:43,680 - INFO - 
+############################################################
+2025-12-16 20:47:43,681 - INFO - 🎉 Grafo gerado com sucesso!
+2025-12-16 20:47:43,681 - INFO - 📊 Total de nós: 1
+2025-12-16 20:47:43,682 - INFO - 🔗 Total de arestas: 0
+2025-12-16 20:47:43,682 - INFO - 📡 Requisições API: 1
+2025-12-16 20:47:43,682 - INFO - ⏱️ Tempo total: 0:00:03.989919
+2025-12-16 20:47:43,683 - INFO - ############################################################
+
+2025-12-16 20:47:43,685 - INFO - 📁 Grafo exportado para: output\graph.json
+2025-12-16 20:47:44,516 - INFO - 📁 Grafo GEXF exportado para: output\graph.gexf
+2025-12-16 20:47:44,551 - INFO - 📁 Grafo GraphML exportado para: output\graph.graphml
+2025-12-16 20:48:04,199 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 20:48:04,201 - INFO - 
+############################################################
+2025-12-16 20:48:04,201 - INFO - 🚀 Iniciando geração do grafo a partir de @neymarjr
+2025-12-16 20:48:04,202 - INFO - ############################################################
+
+2025-12-16 20:48:08,939 - INFO - ✅ Usuário @neymarjr encontrado (ID: 26669533)
+2025-12-16 20:48:08,941 - INFO - 
+==================================================
+2025-12-16 20:48:08,941 - INFO - 📊 Coletando dados de @neymarjr (profundidade: 0)
+2025-12-16 20:48:08,942 - INFO -    Seguidores: 231641756 | Seguindo: 1948
+2025-12-16 20:48:08,942 - INFO - ==================================================
+2025-12-16 20:48:08,943 - INFO - 👥 Buscando seguidores de @neymarjr...
+2025-12-16 20:48:12,923 - ERROR - ❌ Erro ao coletar dados de @neymarjr: 'list' object has no attribute 'get'
+2025-12-16 20:48:12,924 - INFO - 
+############################################################
+2025-12-16 20:48:12,924 - INFO - 🎉 Grafo gerado com sucesso!
+2025-12-16 20:48:12,925 - INFO - 📊 Total de nós: 1
+2025-12-16 20:48:12,925 - INFO - 🔗 Total de arestas: 0
+2025-12-16 20:48:12,926 - INFO - 📡 Requisições API: 2
+2025-12-16 20:48:12,926 - INFO - ⏱️ Tempo total: 0:00:08.721764
+2025-12-16 20:48:12,926 - INFO - ############################################################
+
+2025-12-16 20:48:12,928 - INFO - 📁 Grafo exportado para: output\graph.json
+2025-12-16 20:48:13,734 - INFO - 📁 Grafo GEXF exportado para: output\graph.gexf
+2025-12-16 20:48:13,765 - INFO - 📁 Grafo GraphML exportado para: output\graph.graphml
+2025-12-16 20:50:08,498 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 20:50:08,498 - INFO - 
+############################################################
+2025-12-16 20:50:08,499 - INFO - 🚀 Iniciando geração do grafo a partir de @neymarjr
+2025-12-16 20:50:08,499 - INFO - ############################################################
+
+2025-12-16 20:50:12,878 - INFO - ✅ Usuário @neymarjr encontrado (ID: 26669533)
+2025-12-16 20:50:12,879 - INFO - 
+==================================================
+2025-12-16 20:50:12,880 - INFO - 📊 Coletando dados de @neymarjr (profundidade: 0)
+2025-12-16 20:50:12,881 - INFO -    Seguidores: 231641811 | Seguindo: 1948
+2025-12-16 20:50:12,881 - INFO - ==================================================
+2025-12-16 20:50:12,882 - INFO - 👥 Buscando seguidores de @neymarjr...
+2025-12-16 20:50:18,564 - INFO - ✅ Obtidos 2 seguidores
+2025-12-16 20:50:18,565 - ERROR - ❌ Erro ao coletar dados de @neymarjr: 'list' object has no attribute 'get'
+2025-12-16 20:50:18,565 - INFO - 
+############################################################
+2025-12-16 20:50:18,565 - INFO - 🎉 Grafo gerado com sucesso!
+2025-12-16 20:50:18,565 - INFO - 📊 Total de nós: 1
+2025-12-16 20:50:18,567 - INFO - 🔗 Total de arestas: 0
+2025-12-16 20:50:18,567 - INFO - 📡 Requisições API: 2
+2025-12-16 20:50:18,568 - INFO - ⏱️ Tempo total: 0:00:10.066139
+2025-12-16 20:50:18,568 - INFO - ############################################################
+
+2025-12-16 20:50:18,570 - INFO - 📁 Grafo exportado para: output\graph.json
+2025-12-16 20:50:19,431 - INFO - 📁 Grafo GEXF exportado para: output\graph.gexf
+2025-12-16 20:50:19,463 - INFO - 📁 Grafo GraphML exportado para: output\graph.graphml
+2025-12-16 20:54:15,669 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 20:54:15,670 - INFO - 
+############################################################
+2025-12-16 20:54:15,670 - INFO - 🚀 Iniciando geração do grafo a partir de @turay_penaltis
+2025-12-16 20:54:15,671 - INFO - ############################################################
+
+2025-12-16 20:54:19,782 - INFO - ✅ Usuário @turay_penaltis encontrado (ID: 62114088566)
+2025-12-16 20:54:19,783 - INFO - 
+==================================================
+2025-12-16 20:54:19,783 - INFO - 📊 Coletando dados de @turay_penaltis (profundidade: 0)
+2025-12-16 20:54:19,784 - INFO -    Seguidores: 594 | Seguindo: 962
+2025-12-16 20:54:19,784 - INFO - ==================================================
+2025-12-16 20:54:19,785 - INFO - 👥 Buscando seguidores de @turay_penaltis...
+2025-12-16 20:54:24,977 - INFO - ✅ Obtidos 25 seguidores
+2025-12-16 20:54:24,977 - INFO - 👤 Buscando quem @turay_penaltis segue...
+2025-12-16 20:54:29,860 - INFO - ✅ Obtidos 25 seguindo
+2025-12-16 20:54:29,863 - INFO - ✅ @turay_penaltis: 25 seguidores, 25 seguindo
+2025-12-16 20:54:29,864 - INFO - 📈 Progresso: 45 nós, 50 arestas
+2025-12-16 20:54:29,864 - INFO - 📊 Requisições API: 3
+2025-12-16 20:54:29,865 - WARNING - 🔒 @eliane.oliveiraalmeida.71 é um perfil privado. Pulando...
+2025-12-16 20:54:29,865 - WARNING - 🔒 @_robson_jogador é um perfil privado. Pulando...
+2025-12-16 20:54:29,866 - INFO - 
+==================================================
+2025-12-16 20:54:29,866 - INFO - 📊 Coletando dados de @julio_cesa_2006 (profundidade: 1)
+2025-12-16 20:54:29,866 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:54:29,867 - INFO - ==================================================
+2025-12-16 20:54:29,867 - INFO - 👥 Buscando seguidores de @julio_cesa_2006...
+2025-12-16 20:54:33,350 - WARNING - ⚠️ Erro na API: 403 - {"detail":"User hid data using privacy settings","exc_type":"PrivateAccount"}
+2025-12-16 20:54:33,351 - INFO - ✅ Obtidos 0 seguidores
+2025-12-16 20:54:33,351 - INFO - 👤 Buscando quem @julio_cesa_2006 segue...
+2025-12-16 20:54:36,411 - WARNING - ⚠️ Erro na API: 403 - {"detail":"User hid data using privacy settings","exc_type":"PrivateAccount"}
+2025-12-16 20:54:36,411 - INFO - ✅ Obtidos 0 seguindo
+2025-12-16 20:54:36,413 - INFO - ✅ @julio_cesa_2006: 0 seguidores, 0 seguindo
+2025-12-16 20:54:36,414 - INFO - 📈 Progresso: 45 nós, 50 arestas
+2025-12-16 20:54:36,415 - INFO - 📊 Requisições API: 5
+2025-12-16 20:54:36,415 - INFO - 
+==================================================
+2025-12-16 20:54:36,415 - INFO - 📊 Coletando dados de @_.souzzwt0 (profundidade: 1)
+2025-12-16 20:54:36,416 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:54:36,416 - INFO - ==================================================
+2025-12-16 20:54:36,418 - INFO - 👥 Buscando seguidores de @_.souzzwt0...
+2025-12-16 20:54:40,267 - INFO - ✅ Obtidos 5 seguidores
+2025-12-16 20:54:40,268 - INFO - 👤 Buscando quem @_.souzzwt0 segue...
+2025-12-16 20:54:44,506 - INFO - ✅ Obtidos 24 seguindo
+2025-12-16 20:54:44,509 - INFO - ✅ @_.souzzwt0: 5 seguidores, 24 seguindo
+2025-12-16 20:54:44,509 - INFO - 📈 Progresso: 72 nós, 79 arestas
+2025-12-16 20:54:44,510 - INFO - 📊 Requisições API: 7
+2025-12-16 20:54:44,510 - INFO - 
+############################################################
+2025-12-16 20:54:44,511 - INFO - 🎉 Grafo gerado com sucesso!
+2025-12-16 20:54:44,512 - INFO - 📊 Total de nós: 72
+2025-12-16 20:54:44,512 - INFO - 🔗 Total de arestas: 79
+2025-12-16 20:54:44,514 - INFO - 📡 Requisições API: 7
+2025-12-16 20:54:44,514 - INFO - ⏱️ Tempo total: 0:00:28.839371
+2025-12-16 20:54:44,514 - INFO - ############################################################
+
+2025-12-16 20:54:44,522 - INFO - 📁 Grafo exportado para: output\graph.json
+2025-12-16 20:54:45,376 - INFO - 📁 Grafo GEXF exportado para: output\graph.gexf
+2025-12-16 20:54:45,414 - INFO - 📁 Grafo GraphML exportado para: output\graph.graphml
+2025-12-16 20:57:08,652 - INFO - 📂 Progresso carregado: 72 nós, 79 arestas
+2025-12-16 20:57:11,622 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 20:57:11,622 - INFO - 
+############################################################
+2025-12-16 20:57:11,623 - INFO - 🚀 Iniciando geração do grafo a partir de @turay_penaltis
+2025-12-16 20:57:11,623 - INFO - ############################################################
+
+2025-12-16 20:57:11,623 - INFO - 
+==================================================
+2025-12-16 20:57:11,624 - INFO - 📊 Coletando dados de @brunnabrunna1 (profundidade: 1)
+2025-12-16 20:57:11,624 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:57:11,624 - INFO - ==================================================
+2025-12-16 20:57:11,625 - INFO - 👥 Buscando seguidores de @brunnabrunna1...
+2025-12-16 20:57:22,818 - INFO - ✅ Obtidos 25 seguidores
+2025-12-16 20:57:22,819 - INFO - 👤 Buscando quem @brunnabrunna1 segue...
+2025-12-16 20:57:26,191 - INFO - ✅ Obtidos 25 seguindo
+2025-12-16 20:57:26,193 - INFO - ✅ @brunnabrunna1: 25 seguidores, 25 seguindo
+2025-12-16 20:57:26,195 - INFO - 📈 Progresso: 113 nós, 129 arestas
+2025-12-16 20:57:26,195 - INFO - 📊 Requisições API: 2
+2025-12-16 20:57:26,195 - WARNING - 🔒 @dudaaa_s4nt0s é um perfil privado. Pulando...
+2025-12-16 20:57:26,196 - INFO - 
+==================================================
+2025-12-16 20:57:26,196 - INFO - 📊 Coletando dados de @__nando__062_ (profundidade: 1)
+2025-12-16 20:57:26,199 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:57:26,199 - INFO - ==================================================
+2025-12-16 20:57:26,200 - INFO - 👥 Buscando seguidores de @__nando__062_...
+2025-12-16 20:57:29,397 - WARNING - ⚠️ Erro na API: 403 - {"detail":"User hid data using privacy settings","exc_type":"PrivateAccount"}
+2025-12-16 20:57:29,397 - INFO - ✅ Obtidos 0 seguidores
+2025-12-16 20:57:29,397 - INFO - 👤 Buscando quem @__nando__062_ segue...
+2025-12-16 20:57:32,951 - WARNING - ⚠️ Erro na API: 403 - {"detail":"User hid data using privacy settings","exc_type":"PrivateAccount"}
+2025-12-16 20:57:32,951 - INFO - ✅ Obtidos 0 seguindo
+2025-12-16 20:57:32,952 - INFO - ✅ @__nando__062_: 0 seguidores, 0 seguindo
+2025-12-16 20:57:32,954 - INFO - 📈 Progresso: 113 nós, 129 arestas
+2025-12-16 20:57:32,955 - INFO - 📊 Requisições API: 4
+2025-12-16 20:57:32,955 - INFO - 
+==================================================
+2025-12-16 20:57:32,956 - INFO - 📊 Coletando dados de @jvzin_silva__007 (profundidade: 1)
+2025-12-16 20:57:32,957 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:57:32,957 - INFO - ==================================================
+2025-12-16 20:57:32,958 - INFO - 👥 Buscando seguidores de @jvzin_silva__007...
+2025-12-16 20:57:36,166 - INFO - ✅ Obtidos 16 seguidores
+2025-12-16 20:57:36,166 - INFO - 👤 Buscando quem @jvzin_silva__007 segue...
+2025-12-16 20:57:41,034 - INFO - ✅ Obtidos 14 seguindo
+2025-12-16 20:57:41,038 - INFO - ✅ @jvzin_silva__007: 16 seguidores, 14 seguindo
+2025-12-16 20:57:41,040 - INFO - 📈 Progresso: 135 nós, 159 arestas
+2025-12-16 20:57:41,041 - INFO - 📊 Requisições API: 6
+2025-12-16 20:57:41,041 - WARNING - 🔒 @lilianaoficial.3 é um perfil privado. Pulando...
+2025-12-16 20:57:41,041 - WARNING - 🔒 @priv_santoz00 é um perfil privado. Pulando...
+2025-12-16 20:57:41,042 - WARNING - 🔒 @souzazx_009 é um perfil privado. Pulando...
+2025-12-16 20:57:41,042 - WARNING - 🔒 @reyson_santos_06 é um perfil privado. Pulando...
+2025-12-16 20:57:41,044 - INFO - 
+==================================================
+2025-12-16 20:57:41,048 - INFO - 📊 Coletando dados de @arbitrocastro2000 (profundidade: 1)
+2025-12-16 20:57:41,051 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:57:41,052 - INFO - ==================================================
+2025-12-16 20:57:41,052 - INFO - 👥 Buscando seguidores de @arbitrocastro2000...
+2025-12-16 20:57:44,070 - INFO - ✅ Obtidos 18 seguidores
+2025-12-16 20:57:44,071 - INFO - 👤 Buscando quem @arbitrocastro2000 segue...
+2025-12-16 20:57:47,434 - INFO - ✅ Obtidos 25 seguindo
+2025-12-16 20:57:47,437 - INFO - ✅ @arbitrocastro2000: 18 seguidores, 25 seguindo
+2025-12-16 20:57:47,438 - INFO - 📈 Progresso: 175 nós, 202 arestas
+2025-12-16 20:57:47,439 - INFO - 📊 Requisições API: 8
+2025-12-16 20:57:47,441 - INFO - 
+==================================================
+2025-12-16 20:57:47,445 - INFO - 📊 Coletando dados de @lucassantiagodos_s (profundidade: 1)
+2025-12-16 20:57:47,447 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:57:47,447 - INFO - ==================================================
+2025-12-16 20:57:47,448 - INFO - 👥 Buscando seguidores de @lucassantiagodos_s...
+2025-12-16 20:57:51,861 - INFO - ✅ Obtidos 25 seguidores
+2025-12-16 20:57:51,862 - INFO - 👤 Buscando quem @lucassantiagodos_s segue...
+2025-12-16 20:57:55,737 - INFO - ✅ Obtidos 14 seguindo
+2025-12-16 20:57:55,741 - INFO - ✅ @lucassantiagodos_s: 25 seguidores, 14 seguindo
+2025-12-16 20:57:55,742 - INFO - 📈 Progresso: 207 nós, 241 arestas
+2025-12-16 20:57:55,742 - INFO - 📊 Requisições API: 10
+2025-12-16 20:57:55,743 - INFO - 
+==================================================
+2025-12-16 20:57:55,743 - INFO - 📊 Coletando dados de @sillva_amazonas (profundidade: 1)
+2025-12-16 20:57:55,746 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:57:55,747 - INFO - ==================================================
+2025-12-16 20:57:55,748 - INFO - 👥 Buscando seguidores de @sillva_amazonas...
+2025-12-16 20:57:59,782 - INFO - ✅ Obtidos 22 seguidores
+2025-12-16 20:57:59,784 - INFO - 👤 Buscando quem @sillva_amazonas segue...
+2025-12-16 20:58:03,981 - INFO - ✅ Obtidos 24 seguindo
+2025-12-16 20:58:03,985 - INFO - ✅ @sillva_amazonas: 22 seguidores, 24 seguindo
+2025-12-16 20:58:03,985 - INFO - 📈 Progresso: 239 nós, 287 arestas
+2025-12-16 20:58:03,986 - INFO - 📊 Requisições API: 12
+2025-12-16 20:58:03,986 - INFO - 
+==================================================
+2025-12-16 20:58:03,987 - INFO - 📊 Coletando dados de @rodrigo_carvalho_de_souza (profundidade: 1)
+2025-12-16 20:58:03,987 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:58:03,987 - INFO - ==================================================
+2025-12-16 20:58:03,988 - INFO - 👥 Buscando seguidores de @rodrigo_carvalho_de_souza...
+2025-12-16 20:58:08,484 - INFO - ✅ Obtidos 18 seguidores
+2025-12-16 20:58:08,485 - INFO - 👤 Buscando quem @rodrigo_carvalho_de_souza segue...
+2025-12-16 20:58:14,259 - INFO - ✅ Obtidos 8 seguindo
+2025-12-16 20:58:14,262 - INFO - ✅ @rodrigo_carvalho_de_souza: 18 seguidores, 8 seguindo
+2025-12-16 20:58:14,263 - INFO - 📈 Progresso: 258 nós, 313 arestas
+2025-12-16 20:58:14,263 - INFO - 📊 Requisições API: 14
+2025-12-16 20:58:14,264 - INFO - 
+==================================================
+2025-12-16 20:58:14,264 - INFO - 📊 Coletando dados de @mirian_quintanilha93 (profundidade: 1)
+2025-12-16 20:58:14,265 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:58:14,266 - INFO - ==================================================
+2025-12-16 20:58:14,267 - INFO - 👥 Buscando seguidores de @mirian_quintanilha93...
+2025-12-16 20:58:18,927 - INFO - ✅ Obtidos 24 seguidores
+2025-12-16 20:58:18,929 - INFO - 👤 Buscando quem @mirian_quintanilha93 segue...
+2025-12-16 20:58:23,270 - INFO - ✅ Obtidos 24 seguindo
+2025-12-16 20:58:23,274 - INFO - ✅ @mirian_quintanilha93: 24 seguidores, 24 seguindo
+2025-12-16 20:58:23,274 - INFO - 📈 Progresso: 299 nós, 361 arestas
+2025-12-16 20:58:23,275 - INFO - 📊 Requisições API: 16
+2025-12-16 20:58:23,277 - WARNING - 🔒 @betomoares é um perfil privado. Pulando...
+2025-12-16 20:58:23,277 - WARNING - 🔒 @luanoliveira18 é um perfil privado. Pulando...
+2025-12-16 20:58:23,279 - INFO - 
+==================================================
+2025-12-16 20:58:23,279 - INFO - 📊 Coletando dados de @fsp_flavio (profundidade: 1)
+2025-12-16 20:58:23,279 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 20:58:23,280 - INFO - ==================================================
+2025-12-16 20:58:23,280 - INFO - 👥 Buscando seguidores de @fsp_flavio...
+2025-12-16 20:58:26,326 - INFO - 📁 Grafo exportado para: output\graph_partial.json
+2025-12-16 21:01:40,894 - INFO - 📂 Progresso carregado: 299 nós, 361 arestas
+2025-12-16 21:01:47,155 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 21:01:47,155 - INFO - 
+############################################################
+2025-12-16 21:01:47,155 - INFO - 🚀 Iniciando geração do grafo a partir de @pedroemrx_
+2025-12-16 21:01:47,156 - INFO - ############################################################
+
+2025-12-16 21:01:52,816 - INFO - ✅ Usuário @pedroemrx_ encontrado (ID: 75376932082)
+2025-12-16 21:01:52,817 - INFO - 
+==================================================
+2025-12-16 21:01:52,818 - INFO - 📊 Coletando dados de @pedroemrx_ (profundidade: 0)
+2025-12-16 21:01:52,818 - INFO -    Seguidores: 259 | Seguindo: 467
+2025-12-16 21:01:52,818 - INFO - ==================================================
+2025-12-16 21:01:52,819 - INFO - 👥 Buscando seguidores de @pedroemrx_...
+2025-12-16 21:02:03,106 - INFO - ✅ Obtidos 18 seguidores
+2025-12-16 21:02:03,107 - INFO - 👤 Buscando quem @pedroemrx_ segue...
+2025-12-16 21:02:11,586 - INFO - ✅ Obtidos 20 seguindo
+2025-12-16 21:02:11,588 - INFO - ✅ @pedroemrx_: 18 seguidores, 20 seguindo
+2025-12-16 21:02:11,589 - INFO - 📈 Progresso: 32 nós, 38 arestas
+2025-12-16 21:02:11,589 - INFO - 📊 Requisições API: 3
+2025-12-16 21:02:11,589 - WARNING - 🔒 @_gnclvs000 é um perfil privado. Pulando...
+2025-12-16 21:02:11,589 - WARNING - 🔒 @m.allenkar é um perfil privado. Pulando...
+2025-12-16 21:02:11,591 - WARNING - 🔒 @santx_adrian021 é um perfil privado. Pulando...
+2025-12-16 21:02:11,591 - WARNING - 🔒 @erickzin_xp_77 é um perfil privado. Pulando...
+2025-12-16 21:02:11,591 - WARNING - 🔒 @santtos_ofc19 é um perfil privado. Pulando...
+2025-12-16 21:02:11,592 - WARNING - 🔒 @dennis_sqr é um perfil privado. Pulando...
+2025-12-16 21:02:11,593 - WARNING - 🔒 @adyla_mariaa é um perfil privado. Pulando...
+2025-12-16 21:02:11,593 - WARNING - 🔒 @l1viane__ é um perfil privado. Pulando...
+2025-12-16 21:02:11,594 - WARNING - 🔒 @ray.sant_0 é um perfil privado. Pulando...
+2025-12-16 21:02:11,596 - WARNING - 🔒 @adrielylrs é um perfil privado. Pulando...
+2025-12-16 21:02:11,597 - INFO - 
+==================================================
+2025-12-16 21:02:11,598 - INFO - 📊 Coletando dados de @garotin_ducorte (profundidade: 1)
+2025-12-16 21:02:11,598 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:02:11,599 - INFO - ==================================================
+2025-12-16 21:02:11,600 - INFO - 👥 Buscando seguidores de @garotin_ducorte...
+2025-12-16 21:02:22,836 - INFO - ✅ Obtidos 25 seguidores
+2025-12-16 21:02:22,837 - INFO - 👤 Buscando quem @garotin_ducorte segue...
+2025-12-16 21:02:33,697 - INFO - ✅ Obtidos 22 seguindo
+2025-12-16 21:02:33,699 - INFO - ✅ @garotin_ducorte: 25 seguidores, 22 seguindo
+2025-12-16 21:02:33,699 - INFO - 📈 Progresso: 68 nós, 85 arestas
+2025-12-16 21:02:33,699 - INFO - 📊 Requisições API: 5
+2025-12-16 21:02:33,701 - WARNING - 🔒 @_nataliamoreira25 é um perfil privado. Pulando...
+2025-12-16 21:02:33,702 - WARNING - 🔒 @weslley.souza46 é um perfil privado. Pulando...
+2025-12-16 21:02:33,702 - WARNING - 🔒 @mirellasyz_ é um perfil privado. Pulando...
+2025-12-16 21:02:33,703 - WARNING - 🔒 @julinhaa.3333 é um perfil privado. Pulando...
+2025-12-16 21:02:33,704 - INFO - 
+==================================================
+2025-12-16 21:02:33,704 - INFO - 📊 Coletando dados de @hellen_r.patty (profundidade: 1)
+2025-12-16 21:02:33,704 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:02:33,704 - INFO - ==================================================
+2025-12-16 21:02:33,705 - INFO - 👥 Buscando seguidores de @hellen_r.patty...
+2025-12-16 21:02:42,265 - INFO - ✅ Obtidos 44 seguidores
+2025-12-16 21:02:42,267 - INFO - 👤 Buscando quem @hellen_r.patty segue...
+2025-12-16 21:02:53,276 - INFO - ✅ Obtidos 25 seguindo
+2025-12-16 21:02:53,279 - INFO - ✅ @hellen_r.patty: 44 seguidores, 25 seguindo
+2025-12-16 21:02:53,279 - INFO - 📈 Progresso: 129 nós, 154 arestas
+2025-12-16 21:02:53,280 - INFO - 📊 Requisições API: 7
+2025-12-16 21:02:53,280 - WARNING - 🔒 @sousaa_camiliane é um perfil privado. Pulando...
+2025-12-16 21:02:53,281 - WARNING - 🔒 @eduardamarcia_ é um perfil privado. Pulando...
+2025-12-16 21:02:53,281 - INFO - 
+==================================================
+2025-12-16 21:02:53,282 - INFO - 📊 Coletando dados de @oaduda__ (profundidade: 1)
+2025-12-16 21:02:53,282 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:02:53,283 - INFO - ==================================================
+2025-12-16 21:02:53,283 - INFO - 👥 Buscando seguidores de @oaduda__...
+2025-12-16 21:03:06,366 - INFO - ✅ Obtidos 17 seguidores
+2025-12-16 21:03:06,368 - INFO - 👤 Buscando quem @oaduda__ segue...
+2025-12-16 21:03:11,491 - INFO - ✅ Obtidos 193 seguindo
+2025-12-16 21:03:11,501 - INFO - ✅ @oaduda__: 17 seguidores, 193 seguindo
+2025-12-16 21:03:11,503 - INFO - 📈 Progresso: 328 nós, 364 arestas
+2025-12-16 21:03:11,503 - INFO - 📊 Requisições API: 9
+2025-12-16 21:03:11,503 - WARNING - 🔒 @ruansiilva_7 é um perfil privado. Pulando...
+2025-12-16 21:03:11,505 - INFO - 
+==================================================
+2025-12-16 21:03:11,506 - INFO - 📊 Coletando dados de @rodrigues.danielasoares (profundidade: 1)
+2025-12-16 21:03:11,506 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:03:11,507 - INFO - ==================================================
+2025-12-16 21:03:11,507 - INFO - 👥 Buscando seguidores de @rodrigues.danielasoares...
+2025-12-16 21:03:15,124 - INFO - ✅ Obtidos 24 seguidores
+2025-12-16 21:03:15,125 - INFO - 👤 Buscando quem @rodrigues.danielasoares segue...
+2025-12-16 21:03:24,760 - INFO - ✅ Obtidos 22 seguindo
+2025-12-16 21:03:24,764 - INFO - ✅ @rodrigues.danielasoares: 24 seguidores, 22 seguindo
+2025-12-16 21:03:24,764 - INFO - 📈 Progresso: 358 nós, 410 arestas
+2025-12-16 21:03:24,766 - INFO - 📊 Requisições API: 11
+2025-12-16 21:03:24,766 - INFO - 
+==================================================
+2025-12-16 21:03:24,766 - INFO - 📊 Coletando dados de @_guiilherme7 (profundidade: 1)
+2025-12-16 21:03:24,766 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:03:24,767 - INFO - ==================================================
+2025-12-16 21:03:24,768 - INFO - 👥 Buscando seguidores de @_guiilherme7...
+2025-12-16 21:03:34,222 - INFO - ✅ Obtidos 20 seguidores
+2025-12-16 21:03:34,223 - INFO - 👤 Buscando quem @_guiilherme7 segue...
+2025-12-16 21:03:40,506 - INFO - ✅ Obtidos 23 seguindo
+2025-12-16 21:03:40,513 - INFO - ✅ @_guiilherme7: 20 seguidores, 23 seguindo
+2025-12-16 21:03:40,513 - INFO - 📈 Progresso: 390 nós, 453 arestas
+2025-12-16 21:03:40,514 - INFO - 📊 Requisições API: 13
+2025-12-16 21:03:40,515 - INFO - 
+==================================================
+2025-12-16 21:03:40,516 - INFO - 📊 Coletando dados de @bekadinizz (profundidade: 1)
+2025-12-16 21:03:40,517 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:03:40,517 - INFO - ==================================================
+2025-12-16 21:03:40,518 - INFO - 👥 Buscando seguidores de @bekadinizz...
+2025-12-16 21:03:45,515 - INFO - ✅ Obtidos 99 seguidores
+2025-12-16 21:03:45,521 - INFO - 👤 Buscando quem @bekadinizz segue...
+2025-12-16 21:03:52,561 - INFO - ✅ Obtidos 23 seguindo
+2025-12-16 21:03:52,567 - INFO - ✅ @bekadinizz: 99 seguidores, 23 seguindo
+2025-12-16 21:03:52,567 - INFO - 📈 Progresso: 492 nós, 575 arestas
+2025-12-16 21:03:52,568 - INFO - 📊 Requisições API: 15
+2025-12-16 21:03:52,568 - INFO - 
+==================================================
+2025-12-16 21:03:52,569 - INFO - 📊 Coletando dados de @jonmarcuz (profundidade: 1)
+2025-12-16 21:03:52,569 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:03:52,570 - INFO - ==================================================
+2025-12-16 21:03:52,570 - INFO - 👥 Buscando seguidores de @jonmarcuz...
+2025-12-16 21:03:57,120 - INFO - ✅ Obtidos 24 seguidores
+2025-12-16 21:03:57,121 - INFO - 👤 Buscando quem @jonmarcuz segue...
+2025-12-16 21:04:05,491 - INFO - ✅ Obtidos 25 seguindo
+2025-12-16 21:04:05,497 - INFO - ✅ @jonmarcuz: 24 seguidores, 25 seguindo
+2025-12-16 21:04:05,498 - INFO - 📈 Progresso: 532 nós, 624 arestas
+2025-12-16 21:04:05,500 - INFO - 📊 Requisições API: 17
+2025-12-16 21:04:05,500 - INFO - 
+==================================================
+2025-12-16 21:04:05,501 - INFO - 📊 Coletando dados de @kristal_acai (profundidade: 1)
+2025-12-16 21:04:05,501 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:04:05,502 - INFO - ==================================================
+2025-12-16 21:04:05,502 - INFO - 👥 Buscando seguidores de @kristal_acai...
+2025-12-16 21:04:15,205 - INFO - ✅ Obtidos 15 seguidores
+2025-12-16 21:04:15,206 - INFO - 👤 Buscando quem @kristal_acai segue...
+2025-12-16 21:04:24,397 - INFO - ✅ Obtidos 19 seguindo
+2025-12-16 21:04:24,402 - INFO - ✅ @kristal_acai: 15 seguidores, 19 seguindo
+2025-12-16 21:04:24,402 - INFO - 📈 Progresso: 559 nós, 658 arestas
+2025-12-16 21:04:24,402 - INFO - 📊 Requisições API: 19
+2025-12-16 21:04:24,402 - INFO - 
+==================================================
+2025-12-16 21:04:24,404 - INFO - 📊 Coletando dados de @docortefe (profundidade: 1)
+2025-12-16 21:04:24,405 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:04:24,405 - INFO - ==================================================
+2025-12-16 21:04:24,406 - INFO - 👥 Buscando seguidores de @docortefe...
+2025-12-16 21:04:30,487 - INFO - ✅ Obtidos 17 seguidores
+2025-12-16 21:04:30,488 - INFO - 👤 Buscando quem @docortefe segue...
+2025-12-16 21:04:38,017 - INFO - ✅ Obtidos 14 seguindo
+2025-12-16 21:04:38,023 - INFO - ✅ @docortefe: 17 seguidores, 14 seguindo
+2025-12-16 21:04:38,023 - INFO - 📈 Progresso: 578 nós, 689 arestas
+2025-12-16 21:04:38,024 - INFO - 📊 Requisições API: 21
+2025-12-16 21:04:38,025 - INFO - 
+==================================================
+2025-12-16 21:04:38,026 - INFO - 📊 Coletando dados de @tiago_rodrigues_59 (profundidade: 1)
+2025-12-16 21:04:38,026 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:04:38,026 - INFO - ==================================================
+2025-12-16 21:04:38,027 - INFO - 👥 Buscando seguidores de @tiago_rodrigues_59...
+2025-12-16 21:04:41,658 - INFO - ✅ Obtidos 18 seguidores
+2025-12-16 21:04:41,661 - INFO - 👤 Buscando quem @tiago_rodrigues_59 segue...
+2025-12-16 21:04:49,585 - INFO - ✅ Obtidos 21 seguindo
+2025-12-16 21:04:49,591 - INFO - ✅ @tiago_rodrigues_59: 18 seguidores, 21 seguindo
+2025-12-16 21:04:49,591 - INFO - 📈 Progresso: 608 nós, 728 arestas
+2025-12-16 21:04:49,591 - INFO - 📊 Requisições API: 23
+2025-12-16 21:04:49,592 - INFO - 
+==================================================
+2025-12-16 21:04:49,593 - INFO - 📊 Coletando dados de @twv.deyse (profundidade: 1)
+2025-12-16 21:04:49,593 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:04:49,594 - INFO - ==================================================
+2025-12-16 21:04:49,594 - INFO - 👥 Buscando seguidores de @twv.deyse...
+2025-12-16 21:04:54,780 - INFO - ✅ Obtidos 17 seguidores
+2025-12-16 21:04:54,781 - INFO - 👤 Buscando quem @twv.deyse segue...
+2025-12-16 21:04:57,977 - INFO - ✅ Obtidos 17 seguindo
+2025-12-16 21:04:57,984 - INFO - ✅ @twv.deyse: 17 seguidores, 17 seguindo
+2025-12-16 21:04:57,984 - INFO - 📈 Progresso: 633 nós, 762 arestas
+2025-12-16 21:04:57,984 - INFO - 📊 Requisições API: 25
+2025-12-16 21:04:57,985 - WARNING - 🔒 @brunier_freitas é um perfil privado. Pulando...
+2025-12-16 21:04:57,986 - INFO - 
+==================================================
+2025-12-16 21:04:57,986 - INFO - 📊 Coletando dados de @douglaaas.20 (profundidade: 1)
+2025-12-16 21:04:57,986 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:04:57,986 - INFO - ==================================================
+2025-12-16 21:04:57,988 - INFO - 👥 Buscando seguidores de @douglaaas.20...
+2025-12-16 21:05:10,091 - INFO - ✅ Obtidos 19 seguidores
+2025-12-16 21:05:10,092 - INFO - 👤 Buscando quem @douglaaas.20 segue...
+2025-12-16 21:05:14,056 - INFO - ✅ Obtidos 24 seguindo
+2025-12-16 21:05:14,062 - INFO - ✅ @douglaaas.20: 19 seguidores, 24 seguindo
+2025-12-16 21:05:14,063 - INFO - 📈 Progresso: 659 nós, 805 arestas
+2025-12-16 21:05:14,063 - INFO - 📊 Requisições API: 27
+2025-12-16 21:05:14,064 - INFO - 
+==================================================
+2025-12-16 21:05:14,064 - INFO - 📊 Coletando dados de @jaamile__4 (profundidade: 1)
+2025-12-16 21:05:14,065 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:05:14,065 - INFO - ==================================================
+2025-12-16 21:05:14,066 - INFO - 👥 Buscando seguidores de @jaamile__4...
+2025-12-16 21:05:25,941 - INFO - ✅ Obtidos 79 seguidores
+2025-12-16 21:05:25,945 - INFO - 👤 Buscando quem @jaamile__4 segue...
+2025-12-16 21:05:37,407 - INFO - ✅ Obtidos 22 seguindo
+2025-12-16 21:05:37,415 - INFO - ✅ @jaamile__4: 79 seguidores, 22 seguindo
+2025-12-16 21:05:37,415 - INFO - 📈 Progresso: 737 nós, 906 arestas
+2025-12-16 21:05:37,416 - INFO - 📊 Requisições API: 29
+2025-12-16 21:05:37,420 - INFO - 
+############################################################
+2025-12-16 21:05:37,421 - INFO - 🎉 Grafo gerado com sucesso!
+2025-12-16 21:05:37,421 - INFO - 📊 Total de nós: 737
+2025-12-16 21:05:37,422 - INFO - 🔗 Total de arestas: 906
+2025-12-16 21:05:37,422 - INFO - 📡 Requisições API: 29
+2025-12-16 21:05:37,422 - INFO - ⏱️ Tempo total: 0:03:50.261195
+2025-12-16 21:05:37,423 - INFO - ############################################################
+
+2025-12-16 21:05:37,479 - INFO - 📁 Grafo exportado para: output\graph.json
+2025-12-16 21:05:39,086 - INFO - 📁 Grafo GEXF exportado para: output\graph.gexf
+2025-12-16 21:05:39,207 - INFO - 📁 Grafo GraphML exportado para: output\graph.graphml
+2025-12-16 21:10:31,307 - INFO - 📂 Progresso carregado: 737 nós, 906 arestas
+2025-12-16 21:10:33,920 - INFO - ✅ API HikerAPI inicializada com sucesso!
+2025-12-16 21:10:33,920 - INFO - 
+############################################################
+2025-12-16 21:10:33,920 - INFO - 🚀 Iniciando geração do grafo a partir de @pedroemrx_
+2025-12-16 21:10:33,921 - INFO - ############################################################
+
+2025-12-16 21:10:39,999 - INFO - ✅ Usuário @pedroemrx_ encontrado (ID: 75376932082)
+2025-12-16 21:10:40,000 - INFO - 
+==================================================
+2025-12-16 21:10:40,002 - INFO - 📊 Coletando dados de @pedroemrx_ (profundidade: 0)
+2025-12-16 21:10:40,003 - INFO -    Seguidores: 259 | Seguindo: 467
+2025-12-16 21:10:40,003 - INFO - ==================================================
+2025-12-16 21:10:40,004 - INFO - 👥 Buscando seguidores de @pedroemrx_...
+2025-12-16 21:10:45,797 - INFO -    ... coletados 48 seguidores até agora
+2025-12-16 21:10:48,502 - INFO -    ... coletados 97 seguidores até agora
+2025-12-16 21:10:55,767 - INFO -    ... coletados 145 seguidores até agora
+2025-12-16 21:11:05,493 - INFO -    ... coletados 192 seguidores até agora
+2025-12-16 21:11:12,874 - INFO -    ... coletados 237 seguidores até agora
+2025-12-16 21:11:17,430 - INFO -    ... coletados 259 seguidores até agora
+2025-12-16 21:11:17,431 - INFO - ✅ Obtidos 259 seguidores no total
+2025-12-16 21:11:17,435 - INFO - 👤 Buscando quem @pedroemrx_ segue...
+2025-12-16 21:11:23,301 - INFO -    ... coletados 49 seguidos até agora
+2025-12-16 21:11:30,273 - INFO -    ... coletados 98 seguidos até agora
+2025-12-16 21:11:33,447 - INFO -    ... coletados 146 seguidos até agora
+2025-12-16 21:11:38,297 - INFO -    ... coletados 194 seguidos até agora
+2025-12-16 21:11:42,267 - INFO -    ... coletados 240 seguidos até agora
+2025-12-16 21:11:52,085 - INFO -    ... coletados 284 seguidos até agora
+2025-12-16 21:11:57,457 - INFO -    ... coletados 331 seguidos até agora
+2025-12-16 21:12:06,169 - INFO -    ... coletados 371 seguidos até agora
+2025-12-16 21:12:10,355 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:10,357 - INFO - ✅ Obtidos 371 seguidos no total
+2025-12-16 21:12:10,381 - INFO - ✅ @pedroemrx_: 259 seguidores, 371 seguindo
+2025-12-16 21:12:10,381 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:12:10,382 - INFO - 📊 Requisições API: 16
+2025-12-16 21:12:10,383 - INFO - 
+==================================================
+2025-12-16 21:12:10,383 - INFO - 📊 Coletando dados de @kristal_acai (profundidade: 1)
+2025-12-16 21:12:10,384 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:12:10,384 - INFO - ==================================================
+2025-12-16 21:12:10,385 - INFO - 👥 Buscando seguidores de @kristal_acai...
+2025-12-16 21:12:18,915 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:18,916 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:12:18,916 - INFO - 👤 Buscando quem @kristal_acai segue...
+2025-12-16 21:12:28,876 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:28,876 - INFO - ✅ Obtidos 0 seguidos no total
+2025-12-16 21:12:28,880 - INFO - ✅ @kristal_acai: 0 seguidores, 0 seguindo
+2025-12-16 21:12:28,882 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:12:28,883 - INFO - 📊 Requisições API: 18
+2025-12-16 21:12:28,883 - INFO - 
+==================================================
+2025-12-16 21:12:28,884 - INFO - 📊 Coletando dados de @oliver_gabryel (profundidade: 1)
+2025-12-16 21:12:28,885 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:12:28,885 - INFO - ==================================================
+2025-12-16 21:12:28,885 - INFO - 👥 Buscando seguidores de @oliver_gabryel...
+2025-12-16 21:12:31,747 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:31,749 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:12:31,749 - INFO - 👤 Buscando quem @oliver_gabryel segue...
+2025-12-16 21:12:36,671 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:36,671 - INFO - ✅ Obtidos 0 seguidos no total
+2025-12-16 21:12:36,686 - INFO - ✅ @oliver_gabryel: 0 seguidores, 0 seguindo
+2025-12-16 21:12:36,687 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:12:36,689 - INFO - 📊 Requisições API: 20
+2025-12-16 21:12:36,689 - WARNING - 🔒 @annallyviaaa é um perfil privado. Pulando...
+2025-12-16 21:12:36,691 - WARNING - 🔒 @cf_luizaasz é um perfil privado. Pulando...
+2025-12-16 21:12:36,691 - WARNING - 🔒 @_00janee é um perfil privado. Pulando...
+2025-12-16 21:12:36,691 - WARNING - 🔒 @adriellys.__ é um perfil privado. Pulando...
+2025-12-16 21:12:36,692 - WARNING - 🔒 @claraaxs_77 é um perfil privado. Pulando...
+2025-12-16 21:12:36,692 - WARNING - 🔒 @nicoleevelynzx é um perfil privado. Pulando...
+2025-12-16 21:12:36,694 - INFO - 
+==================================================
+2025-12-16 21:12:36,694 - INFO - 📊 Coletando dados de @renan1.0 (profundidade: 1)
+2025-12-16 21:12:36,694 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:12:36,696 - INFO - ==================================================
+2025-12-16 21:12:36,696 - INFO - 👥 Buscando seguidores de @renan1.0...
+2025-12-16 21:12:38,718 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:38,719 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:12:38,720 - INFO - 👤 Buscando quem @renan1.0 segue...
+2025-12-16 21:12:42,873 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:42,874 - INFO - ✅ Obtidos 0 seguidos no total
+2025-12-16 21:12:42,879 - INFO - ✅ @renan1.0: 0 seguidores, 0 seguindo
+2025-12-16 21:12:42,880 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:12:42,880 - INFO - 📊 Requisições API: 22
+2025-12-16 21:12:42,880 - WARNING - 🔒 @_carlla__15 é um perfil privado. Pulando...
+2025-12-16 21:12:42,881 - INFO - 
+==================================================
+2025-12-16 21:12:42,882 - INFO - 📊 Coletando dados de @sousa_ldm (profundidade: 1)
+2025-12-16 21:12:42,882 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:12:42,882 - INFO - ==================================================
+2025-12-16 21:12:42,882 - INFO - 👥 Buscando seguidores de @sousa_ldm...
+2025-12-16 21:12:44,624 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:44,625 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:12:44,625 - INFO - 👤 Buscando quem @sousa_ldm segue...
+2025-12-16 21:12:52,334 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:52,335 - INFO - ✅ Obtidos 0 seguidos no total
+2025-12-16 21:12:52,339 - INFO - ✅ @sousa_ldm: 0 seguidores, 0 seguindo
+2025-12-16 21:12:52,340 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:12:52,341 - INFO - 📊 Requisições API: 24
+2025-12-16 21:12:52,342 - WARNING - 🔒 @weslley.souza46 é um perfil privado. Pulando...
+2025-12-16 21:12:52,343 - INFO - 
+==================================================
+2025-12-16 21:12:52,344 - INFO - 📊 Coletando dados de @xuxafortaleza (profundidade: 1)
+2025-12-16 21:12:52,344 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:12:52,344 - INFO - ==================================================
+2025-12-16 21:12:52,344 - INFO - 👥 Buscando seguidores de @xuxafortaleza...
+2025-12-16 21:12:59,097 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:12:59,097 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:12:59,097 - INFO - 👤 Buscando quem @xuxafortaleza segue...
+2025-12-16 21:13:01,712 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:13:01,713 - INFO - ✅ Obtidos 0 seguidos no total
+2025-12-16 21:13:01,720 - INFO - ✅ @xuxafortaleza: 0 seguidores, 0 seguindo
+2025-12-16 21:13:01,721 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:13:01,722 - INFO - 📊 Requisições API: 26
+2025-12-16 21:13:01,725 - WARNING - 🔒 @raianesilvaa___ é um perfil privado. Pulando...
+2025-12-16 21:13:01,728 - WARNING - 🔒 @lorenasoousa._ é um perfil privado. Pulando...
+2025-12-16 21:13:01,729 - WARNING - 🔒 @rayssa.kayane é um perfil privado. Pulando...
+2025-12-16 21:13:01,729 - WARNING - 🔒 @adrielylrs é um perfil privado. Pulando...
+2025-12-16 21:13:01,730 - WARNING - 🔒 @sabarros7 é um perfil privado. Pulando...
+2025-12-16 21:13:01,735 - INFO - 
+==================================================
+2025-12-16 21:13:01,736 - INFO - 📊 Coletando dados de @_palpites_multiplass (profundidade: 1)
+2025-12-16 21:13:01,737 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:13:01,737 - INFO - ==================================================
+2025-12-16 21:13:01,738 - INFO - 👥 Buscando seguidores de @_palpites_multiplass...
+2025-12-16 21:13:03,980 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:13:03,980 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:13:03,981 - INFO - 👤 Buscando quem @_palpites_multiplass segue...
+2025-12-16 21:13:08,286 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:13:08,287 - INFO - ✅ Obtidos 0 seguidos no total
+2025-12-16 21:13:08,291 - INFO - ✅ @_palpites_multiplass: 0 seguidores, 0 seguindo
+2025-12-16 21:13:08,293 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:13:08,293 - INFO - 📊 Requisições API: 28
+2025-12-16 21:13:08,294 - INFO - 
+==================================================
+2025-12-16 21:13:08,294 - INFO - 📊 Coletando dados de @vtduzcorte7 (profundidade: 1)
+2025-12-16 21:13:08,294 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:13:08,296 - INFO - ==================================================
+2025-12-16 21:13:08,296 - INFO - 👥 Buscando seguidores de @vtduzcorte7...
+2025-12-16 21:13:11,509 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:13:11,510 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:13:11,510 - INFO - 👤 Buscando quem @vtduzcorte7 segue...
+2025-12-16 21:13:17,998 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:13:17,998 - INFO - ✅ Obtidos 0 seguidos no total
+2025-12-16 21:13:18,002 - INFO - ✅ @vtduzcorte7: 0 seguidores, 0 seguindo
+2025-12-16 21:13:18,002 - INFO - 📈 Progresso: 538 nós, 630 arestas
+2025-12-16 21:13:18,004 - INFO - 📊 Requisições API: 30
+2025-12-16 21:13:18,005 - INFO - 
+==================================================
+2025-12-16 21:13:18,006 - INFO - 📊 Coletando dados de @tmso4res7 (profundidade: 1)
+2025-12-16 21:13:18,006 - INFO -    Seguidores: 0 | Seguindo: 0
+2025-12-16 21:13:18,007 - INFO - ==================================================
+2025-12-16 21:13:18,007 - INFO - 👥 Buscando seguidores de @tmso4res7...
+2025-12-16 21:13:20,811 - WARNING - ⚠️ Erro na API: 402 - {"state":false,"error":"Top up your account at https://hikerapi.com/billing","exc_type":"InsufficientFunds"}
+2025-12-16 21:13:20,811 - INFO - ✅ Obtidos 0 seguidores no total
+2025-12-16 21:13:20,811 - INFO - 👤 Buscando quem @tmso4res7 segue...
+2025-12-16 21:13:26,509 - INFO - 📁 Grafo exportado para: output\graph_partial.json

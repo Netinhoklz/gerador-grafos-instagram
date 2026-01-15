@@ -1,0 +1,10 @@
+# Dependências para o Gerador de Grafos do Instagram
+# ==================================================
+
+# Visualização e Grafos
+networkx>=2.8.0
+matplotlib>=3.5.0
+pyvis>=0.3.0
+
+# Utilitários
+requests>=2.28.0
